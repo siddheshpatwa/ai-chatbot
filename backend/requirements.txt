@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────
+# WEB FRAMEWORK
+# ─────────────────────────────────────────────
+fastapi==0.111.0          # The web framework for building our APIs
+uvicorn==0.29.0           # ASGI server that runs FastAPI (like a waiter serving requests)
+python-multipart==0.0.9   # Required for file uploads in FastAPI
+
+# ─────────────────────────────────────────────
+# AI / MACHINE LEARNING
+# ─────────────────────────────────────────────
+torch==2.3.0              # PyTorch - the engine that runs neural networks locally
+transformers==4.41.0      # Hugging Face library - loads pretrained models (TinyLlama, Phi-2)
+accelerate==1.13.0        # Required by transformers for model loading optimizations
+sentence-transformers==3.0.0  # Loads embedding models (all-MiniLM-L6-v2)
+                              # Embeddings = converting text into vectors (numbers)
+
+# ─────────────────────────────────────────────
+# VECTOR DATABASE
+# ─────────────────────────────────────────────
+faiss-cpu==1.8.0          # Facebook AI Similarity Search - stores and searches vectors
+                          # Use faiss-gpu if you have a CUDA GPU
+
+chromadb==0.5.0           # Alternative vector DB with built-in persistence and metadata
+
+# ─────────────────────────────────────────────
+# DOCUMENT PROCESSING
+# ─────────────────────────────────────────────
+pypdf==4.2.0              # Read and extract text from PDF files
+pandas==2.2.2             # Read and process CSV files
+python-docx==1.1.0        # Read .docx Word documents (optional but useful)
+
+# ─────────────────────────────────────────────
+# DATABASE (metadata + chat history)
+# ─────────────────────────────────────────────
+sqlalchemy==2.0.30        # ORM for SQLite - stores document metadata and chat history
+aiosqlite==0.20.0         # Async SQLite driver (works with FastAPI's async model)
+
+# ─────────────────────────────────────────────
+# UTILITIES
+# ─────────────────────────────────────────────
+pydantic==2.7.1           # Data validation - defines the shape of API request/response data
+python-dotenv==1.0.1      # Load environment variables from a .env file
+loguru==0.7.2             # Better logging than Python's built-in logging module
+httpx==0.27.0             # Async HTTP client (useful for testing and future integrations)
